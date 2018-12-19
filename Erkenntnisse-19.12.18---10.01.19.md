@@ -16,3 +16,4 @@ curve
 
 - http://holoviews.org/reference/apps/bokeh/selection_stream.html
 - http://holoviews.org/reference/streams/bokeh/Selection1D_tap.html#bokeh-gallery-selection1d-tap
+- http://holoviews.org/user_guide/Responding_to_Events.html
