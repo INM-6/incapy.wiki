@@ -1,5 +1,5 @@
 - HoloViews extension: conda install -c pyviz/label/dev holoviews
-- Folgende Äquivalenz gilt:
+- Folgende Äquivalenz gilt (Anzeigen von Plots):
 ```
 def f():
     curve = hv.Curve((xs, ys))
