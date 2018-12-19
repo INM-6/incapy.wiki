@@ -3,6 +3,8 @@
 Protokolle – Projekt
 Interactive Neural Correlation Analyzer for PY (INCAPY)
 
+[Diagramm](files/Model\ View\ Controller.odt "Diagramm")
+
 12.12.18. 
 
 9:00-12:00 Uhr
