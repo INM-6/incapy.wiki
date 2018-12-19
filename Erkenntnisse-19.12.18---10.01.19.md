@@ -1,0 +1,1 @@
+- HoloViews extension: conda install -c pyviz/label/dev holoviews
