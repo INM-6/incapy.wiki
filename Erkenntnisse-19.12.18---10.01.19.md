@@ -13,3 +13,5 @@ f()
 curve = hv.Curve((xs, ys))
 curve
 ```
+
+- http://holoviews.org/reference/apps/bokeh/selection_stream.html
