@@ -6,11 +6,11 @@ Interactive Neural Correlation Analyzer for PY (INCAPY)
 12.12.18. 
 
 9:00-12:00 Uhr
-erstes Treffen mit dem Auftraggeber (Michael Denker und Daniel Zielasko)
-die Hintergründe zur Projektarbeit wurden uns erläutert    
-die bereits implementierte Anwendung wurde uns vorgestellt (force directed graph layout)
-Ziel: Portierung einer bereits vorhandenen Implementierung in C++ zu Python, um die Software leicht nutzbar und erweiterbar zu machen
-Anforderungen: 
+* erstes Treffen mit dem Auftraggeber (Michael Denker und Daniel Zielasko)
+* die Hintergründe zur Projektarbeit wurden uns erläutert    
+* die bereits implementierte Anwendung wurde uns vorgestellt (force directed graph layout)
+* Ziel: Portierung einer bereits vorhandenen Implementierung in C++ zu Python, um die Software leicht nutzbar und   erweiterbar zu machen
+* Anforderungen: 
 Basisimplementierung, d.h. die Knoten (10x10) sollen dargestellt werden und animiert werden
 Änderung der zugrundeliegenden Kantengewichte (neue Gewichtsmatrix für force directed layout)
 Architektur sollte leicht erweiterbar sein
@@ -19,8 +19,8 @@ zusätzliche Features, falls genügend Zeit vorhanden:
 Zeit veränderbar (1. wie schnell läuft die Animation, 2. wie schnell wird die neue Matrix geladen)
 die Anwendung ist als Skript aufrufbar, schreibt Ergebnis-Plot auf Festplatte o.ä.
 12:00-16:00 Uhr
-Name fuer die Anwendung wurde festgelegt: Interactive Neural Correlation Analyzer for PY (INCAPY)
-erste Diskussion über die Architektur → Model-View-Controller wird verwendet
+* Name fuer die Anwendung wurde festgelegt: Interactive Neural Correlation Analyzer for PY (INCAPY)
+* erste Diskussion über die Architektur → Model-View-Controller wird verwendet
 Wichtige Erkenntnisse:
 Schnittstellenklasse, die sowohl Standalone als auch API bereitstellt
 Laderoutine als Top-Level-Funktionen? Oder Klasse, die das Laden regelt und Model übergeben bekommt
