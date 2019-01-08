@@ -20,3 +20,5 @@ curve
 
 JavaScript Error: window.pyviz.plot_index is undefined
  => conda install -c pyviz holoviews
+
+[HoloViews](files/HoloViewsTest.ipynb "HoloViews")
