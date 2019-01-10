@@ -1,0 +1,1 @@
+- Daten laden: edgeIDs? Einfach ignoriert bisher; edges werden automatisch generiert?; adjacency ignoriert, isDirected ignoriert; Verallgemeinerung?????? oder nur feste Namen reinlesen
